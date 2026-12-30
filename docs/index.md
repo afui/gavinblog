@@ -2,7 +2,7 @@
 layout: home
 
 hero:
-  name: "Jersey's Blog"
+  name: "Gavin's Blog"
   text: "AI 工程化 & Python 技术知识库"
   tagline: 坚持是一种品格 — 系统化的技术学习与实战记录
   actions:
@@ -11,7 +11,7 @@ hero:
       link: /guide
     - theme: alt
       text: GitHub
-      link: https://github.com/leejersey
+      link: https://github.com/leegavin
 
 features:
   - icon: 🐍

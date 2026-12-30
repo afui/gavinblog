@@ -1,8 +1,8 @@
-# Jersey's Blog
+# Gavin's Blog
 
 > 基于 VitePress 的个人技术知识库，内容自动同步自 Obsidian 仓库。
 >
-> 🔗 **在线地址**：[https://leejersey.github.io](https://leejersey.github.io)
+> 🔗 **在线地址**：[https://leegavin.github.io](https://leegavin.github.io)
 
 ## 🏗️ 架构
 
@@ -30,7 +30,7 @@ GitHub Pages（自动部署）
 ### 1. 写完笔记后同步 & 预览
 
 ```bash
-cd ~/Documents/code/leejersey.github.io
+cd ~/Documents/code/leegavin.github.io
 
 # 同步 Obsidian 笔记到 VitePress
 python sync_docs.py
@@ -54,7 +54,7 @@ git push
 ### 3. 一键发布（推荐）
 
 ```bash
-cd ~/Documents/code/leejersey.github.io && python sync_docs.py && git add -A && git commit -m "docs: sync $(date +%Y-%m-%d)" && git push
+cd ~/Documents/code/leegavin.github.io && python sync_docs.py && git add -A && git commit -m "docs: sync $(date +%Y-%m-%d)" && git push
 ```
 
 ---
@@ -62,7 +62,7 @@ cd ~/Documents/code/leejersey.github.io && python sync_docs.py && git add -A && 
 ## 📁 项目结构
 
 ```
-leejersey.github.io/
+leegavin.github.io/
 ├── docs/                          ← VitePress 文档目录
 │   ├── .vitepress/
 │   │   ├── config.mts             ← 主配置（主题、导航、搜索、代码高亮）
@@ -107,7 +107,7 @@ EXCLUDE_DIRS = {
 ### 自定义域名
 
 1. 在 `docs/public/` 下创建 `CNAME` 文件，写入你的域名
-2. 在域名 DNS 添加 CNAME 记录指向 `leejersey.github.io`
+2. 在域名 DNS 添加 CNAME 记录指向 `leegavin.github.io`
 3. GitHub 仓库 Settings → Pages → Custom domain 填入域名
 
 ---
@@ -151,7 +151,7 @@ EXCLUDE_DIRS = {
 
 ```bash
 # 安装 Node.js 依赖
-cd ~/Documents/code/leejersey.github.io
+cd ~/Documents/code/leegavin.github.io
 npm install
 
 # 安装 Python（同步脚本需要，macOS 自带）
@@ -167,7 +167,7 @@ git commit -m "docs: init vitepress site"
 git push
 ```
 
-GitHub Actions 会自动构建并部署到 `https://leejersey.github.io`。
+GitHub Actions 会自动构建并部署到 `https://leegavin.github.io`。
 
 ---
 

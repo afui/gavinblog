@@ -1,5 +1,5 @@
 {
-  "name": "leejersey.github.io",
+  "name": "leegavin.github.io",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -11,16 +11,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/leejersey/leejersey.github.io.git"
+    "url": "git+https://github.com/leegavin/leegavin.github.io.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/leejersey/leejersey.github.io/issues"
+    "url": "https://github.com/leegavin/leegavin.github.io/issues"
   },
-  "homepage": "https://github.com/leejersey/leejersey.github.io#readme",
+  "homepage": "https://github.com/leegavin/leegavin.github.io#readme",
   "devDependencies": {
     "vitepress": "^1.6.4"
   }
