@@ -2,7 +2,7 @@ import { defineConfig } from 'vitepress'
 import sidebarData from './sidebar.json'
 
 export default defineConfig({
-  title: "Jersey's Blog",
+  title: "Gavin's Blog",
   description: "坚持是一种品格 — AI 工程化 & Python 技术知识库",
   lang: 'zh-CN',
   cleanUrls: true,
@@ -16,7 +16,7 @@ export default defineConfig({
 
   themeConfig: {
     logo: '/logo.svg',
-    siteTitle: "Jersey's Blog",
+    siteTitle: "Gavin's Blog",
 
     nav: [
       { text: '首页', link: '/' },
@@ -67,12 +67,12 @@ export default defineConfig({
     sidebar: sidebarData,
 
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/leejersey' },
+      { icon: 'github', link: 'https://github.com/afui' },
     ],
 
     footer: {
       message: '坚持是一种品格',
-      copyright: 'Copyright © 2024-2026 Jersey'
+      copyright: 'Copyright © 2026 Gavin'
     },
 
     search: {
